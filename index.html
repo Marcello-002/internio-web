@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intern.io · La libreta de tu internado</title>
+<meta name="description" content="Anota la visita, los pendientes, el laboratorio y las imágenes de cada paciente en tu celular. Funciona sin internet y sin cuenta.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="barra">
+<div class="contenedor barra-fila">
+<a class="marca" href="index.html"><img src="logo.png" alt="" width="40" height="40"><span>Intern<span class="io">.io</span></span></a>
+<nav class="menu" aria-label="Secciones">
+<a href="#funciones">Funciones</a>
+<a href="#privacidad">Privacidad</a>
+<a href="#contacto">Contacto</a>
+<a class="boton boton-chico" href="#descargar">Descargar</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="contenedor portada">
+<div class="portada-texto">
+<p class="etiqueta">PARA INTERNOS DE MEDICINA</p>
+<h1>La libreta de tu internado, ordenada por camas.</h1>
+<p class="bajada">Anota la visita, los pendientes, el laboratorio y las imágenes de cada paciente en tu celular. Funciona sin internet y sin cuenta.</p>
+<div class="acciones" id="descargar">
+<!-- El enlace funciona cuando la app esté publicada en Google Play. -->
+<a class="boton boton-play" href="https://play.google.com/store/apps/details?id=com.internio.app">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3l14 9-14 9V3z"></path></svg>
+<span><small>Disponible en</small>Google Play</span>
+</a>
+<a class="boton boton-claro" href="#funciones">Ver qué hace</a>
+</div>
+<p class="nota">Android · Pago único, sin suscripciones</p>
+</div>
+
+<div class="portada-celular" aria-hidden="true">
+<div class="celular">
+<div class="pantalla">
+<div class="pantalla-cabecera"><strong>Camas</strong><span class="pildora">Medicina · Sede A</span></div>
+<div class="cama"><div class="cama-fila"><strong>Cama 12</strong><span>68 a · M</span></div><p>Neumonía adquirida en la comunidad</p><div class="avance"><div class="barra-avance"><div style="width: 60%"></div></div><span>3 de 5</span></div></div>
+<div class="cama"><div class="cama-fila"><strong>Cama 14</strong><span>45 a · F</span></div><p>Pielonefritis aguda</p><div class="avance"><div class="barra-avance"><div style="width: 100%"></div></div><span>4 de 4</span></div></div>
+<div class="cama"><div class="cama-fila"><strong>Cama 17</strong><span>72 a · M</span></div><p>Insuficiencia cardiaca descompensada</p><div class="avance"><div class="barra-avance"><div style="width: 20%"></div></div><span>1 de 5</span></div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="banda-celeste" id="funciones">
+<div class="contenedor seccion">
+<div class="seccion-titulo">
+<p class="etiqueta">QUÉ HACE</p>
+<h2>Todo lo de la visita, en un solo lugar.</h2>
+</div>
+<div class="funciones">
+<div class="funcion">
+<div class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"></path><path d="M3 14h18"></path><path d="M7 10V7"></path></svg></div>
+<h3>Pacientes por cama</h3>
+<p>Cada rotación con sus camas. Das de alta y la cama queda libre, sin borrar nada a mano.</p>
+</div>
+<div class="funcion">
+<div class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></div>
+<h3>Evolución del día</h3>
+<p>Signos vitales, historia y evolución. Copias la de ayer y solo cambias lo nuevo.</p>
+</div>
+<div class="funcion">
+<div class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></div>
+<h3>Pendientes con aviso</h3>
+<p>Lo que falta por paciente, con recordatorio a la hora que elijas.</p>
+</div>
+<div class="funcion">
+<div class="icono"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6"></path><path d="M10 3v6L4 20a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1L14 9V3"></path></svg></div>
+<h3>Laboratorio e imágenes</h3>
+<p>Resultados por fecha, cultivos y fotos de informes guardadas dentro de la app.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="banda-navy" id="privacidad">
+<div class="contenedor seccion privacidad">
+<div class="privacidad-texto">
+<p class="etiqueta etiqueta-clara">PRIVACIDAD</p>
+<h2>Tus apuntes no salen de tu celular.</h2>
+<p>La app no tiene permiso de internet. Nadie más, ni nosotros, puede ver lo que anotas.</p>
+<a href="privacidad.html">Lee la política de privacidad</a>
+</div>
+<ul class="chequeos">
+<li><span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></span>Sin internet, sin servidores</li>
+<li><span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></span>Sin cuenta, correo ni publicidad</li>
+<li><span class="check" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"></path></svg></span>Bloqueo con PIN y capturas bloqueadas</li>
+</ul>
+</div>
+</section>
+
+<section class="contenedor">
+<p class="importante"><strong>Importante.</strong> Intern.io es una herramienta personal de apuntes. No es una historia clínica ni un dispositivo médico, y no reemplaza los registros oficiales de tu hospital. No registres datos que identifiquen a tus pacientes.</p>
+</section>
+</main>
+
+<footer class="contenedor pie-inicio" id="contacto">
+<div class="pie-marca">
+<span class="marca marca-chica"><img src="logo.png" alt="" width="32" height="32"><span>Intern<span class="io">.io</span></span></span>
+<p>© 2026 Intern.io. Todos los derechos reservados.</p>
+</div>
+<div class="pie-columnas">
+<div><p class="etiqueta">LEGAL</p><a href="privacidad.html">Política de privacidad</a><a href="terminos.html">Términos de uso</a></div>
+<div><p class="etiqueta">CONTACTO</p><a href="mailto:medtask2@gmail.com">medtask2@gmail.com</a><a href="https://www.instagram.com/_intern.io_/">Instagram @_intern.io_</a></div>
+</div>
+</footer>
+</body>
+</html>
